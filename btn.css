@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.rejist{
+    width: 400px;
+    height: 520px;
+    background-color:rgba(84, 241, 113, 0.1);
+    margin-left: 200px;
+    border: 1px solid;
+    margin-top: 20px;
+    border-radius: 15px;
+}
+.rejist h1{
+    padding-top: 20px;
+     padding-left: 90px;
+     color: #a4161a;
+}
+.re{
+    margin-top: 20px;
+}
+
+.re input,label{
+    width: 230px;
+    height: 30px;
+    margin-left: 70px;
+    padding-left: 3px;
+    padding-bottom: 5px;
+}
+
+.re button{
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgba(164, 22, 26,1);
+    color: #fff;
+    margin-left: 85px;
+    animation: re 4s;
+}
+.re button:hover{
+    background-color: chocolate;
+}
+
+@keyframes re {
+    from{
+        transform: scale(0.9);
+        background-color: chocolate;
+    }
+
+    to{
+        transform: scale(0.5);
+        background-color: chocolate;
+    }
+    
+}
